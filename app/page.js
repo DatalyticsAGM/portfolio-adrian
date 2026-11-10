@@ -1,6 +1,6 @@
 import Link from 'next/link';
 
-const CV_URL = '/docs/cv-adrian-es.pdf';
+const CV_URL = '/docs/CV-Adrian-Gallardo-Munoz-Data-Analyst.pdf';
 const LINKEDIN_URL = 'https://www.linkedin.com/in/adriangallardomu%C3%B1oz/';
 
 const experiencia = [
@@ -194,7 +194,7 @@ export default function Inicio() {
               <a href="https://github.com/DatalyticsAGM" target="_blank" rel="noopener noreferrer" className="boton grande">
                 Ver GitHub
               </a>
-              <a href={CV_URL} download="CV_Adrian_Gallardo.pdf" className="boton grande secundario">
+              <a href={CV_URL} download="CV-Adrian-Gallardo-Munoz-Data-Analyst.pdf" className="boton grande secundario">
                 Descargar CV
               </a>
             </div>

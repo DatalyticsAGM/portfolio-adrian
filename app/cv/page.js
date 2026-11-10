@@ -18,7 +18,7 @@ export default function Cv() {
             Consúltalo aquí mismo o descárgalo en el idioma que prefieras.
           </p>
           <div className="contacto-botones" style={{ marginBottom: '1rem' }}>
-            <a href="/docs/cv-adrian-es.pdf" download="CV_Adrian_Gallardo.pdf" className="boton grande">
+            <a href="/docs/CV-Adrian-Gallardo-Munoz-Data-Analyst.pdf" download="CV-Adrian-Gallardo-Munoz-Data-Analyst.pdf" className="boton grande">
               Descargar CV en Español
             </a>
             <a href="/docs/cv-adrian-en.pdf" download className="boton grande secundario" style={{ borderColor: 'var(--azul-oscuro)', color: 'var(--azul-oscuro)' }}>
@@ -26,7 +26,7 @@ export default function Cv() {
             </a>
           </div>
           <div className="cv-visor">
-            <iframe src="/docs/cv-adrian-es.pdf" title="Currículum vitae de Adrián Gallardo" />
+            <iframe src="/docs/CV-Adrian-Gallardo-Munoz-Data-Analyst.pdf" title="Currículum vitae de Adrián Gallardo" />
           </div>
         </div>
       </section>
