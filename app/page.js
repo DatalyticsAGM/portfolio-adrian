@@ -5,28 +5,29 @@ const LINKEDIN_URL = 'https://www.linkedin.com/in/adriangallardomu%C3%B1oz/';
 
 const experiencia = [
   {
-    puesto: 'Controller Financiero',
+    puesto: 'Controller Financiero – Data Analyst',
     empresa: 'Grupo Vectalia',
     fechas: 'Feb. 2026 — May. 2026 · Alicante · Cobertura de baja por maternidad',
     puntos: [
-      'Consolidación y control presupuestario del grupo: validación de presupuestos frente a históricos y seguimiento estricto de desviaciones.',
-      'Análisis de rentabilidad por unidad de negocio: ratios financieros, márgenes operativos y cuenta de resultados.',
-      'Supervisión de estudios económico-financieros para licitaciones, contrastando la viabilidad de cada propuesta.',
-      'Reporting ejecutivo de KPIs financieros a Dirección General para la toma de decisiones estratégicas.'
+      'Extracción de datos de SAP para varias unidades de negocio y reporting en Excel de rentabilidad, márgenes y desviaciones para Dirección General.',
+      'Apoyo en la implantación de SAP Analytics Cloud (SAC) para el departamento de Controlling.',
+      'Control presupuestario: validación de presupuestos frente a históricos y seguimiento de desviaciones.',
+      'Apoyo en estudios económico-financieros para licitaciones.'
     ],
-    herramientas: ['Power BI', 'SAP BI', 'ERP', 'Excel']
+    herramientas: ['SAP', 'SAP Analytics Cloud', 'Excel']
   },
   {
-    puesto: 'Controller Comercial / Industrial',
+    puesto: 'Controller Comercial – Data Analyst',
     empresa: 'Vacavaliente EU',
     fechas: 'Jul. 2025 — Dic. 2025 · Elche',
     puntos: [
-      'Automatización de procesos administrativos, comerciales, logísticos y financieros.',
-      'Implantación del ERP Odoo: cargas masivas de datos y formación a los empleados.',
+      'Script en Python (Google Colab) que genera los albaranes de El Corte Inglés: de unas 8 horas de trabajo manual a 5 minutos.',
+      'Participación en la implantación del ERP Odoo: cargas masivas de datos (como las tarifas de precios) y formación a los empleados.',
+      'Automatización de informes y procesos administrativos, comerciales y logísticos.',
       'Análisis de KPIs de negocio (ventas, márgenes, promociones, ROI) y seguimiento de desviaciones presupuesto vs. real.',
       'Apoyo en presupuesto, forecast y cierre mensual; evaluación de inversiones comerciales y campañas.'
     ],
-    herramientas: ['Odoo', 'Google Sheets', 'Excel', 'Power BI']
+    herramientas: ['Odoo', 'Python', 'Excel', 'Google Sheets']
   },
   {
     puesto: 'Business Intelligence',
@@ -218,13 +219,13 @@ export default function Inicio() {
               <li>ETL y modelado de datos con Power Query y SQL</li>
               <li>Reporting de KPIs y cuadros de mando para la toma de decisiones</li>
               <li>Excel avanzado: tablas dinámicas y limpieza de datos</li>
-              <li>Automatización de procesos y flujos de datos (Power Query, n8n)</li>
+              <li>Automatización de procesos y flujos de datos (Power Query, Python, n8n)</li>
               <li>Análisis estadístico en R y primeras prácticas de Machine Learning (TFG)</li>
             </ul>
             <div className="badges">
               <span>Power BI</span><span>Excel avanzado</span><span>Power Query</span><span>SQL</span>
               <span>PostgreSQL</span><span>R</span><span>Metabase</span><span>ETL</span>
-              <span>n8n</span><span>IA (Claude)</span>
+              <span>Python</span><span>n8n</span><span>IA (Claude)</span>
             </div>
           </div>
         </div>

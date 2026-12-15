@@ -10,28 +10,29 @@ const LINKEDIN_URL = 'https://www.linkedin.com/in/adriangallardomu%C3%B1oz/';
 
 const experiencia = [
   {
-    puesto: 'Financial Controller',
+    puesto: 'Financial Controller – Data Analyst',
     empresa: 'Grupo Vectalia',
     fechas: 'Feb 2026 — May 2026 · Alicante · Maternity-leave cover',
     puntos: [
-      'Group budget consolidation: validated budgets against historical data and closely monitored variances.',
-      'Profitability analysis by business unit: financial ratios, operating margins and P&L insights.',
-      'Reviewed economic-financial feasibility studies supporting public-tender bids.',
-      'Executive reporting of financial KPIs to General Management for strategic decision-making.'
+      'Extracted SAP data for several business units and built Excel reporting on profitability, margins and variances for General Management.',
+      'Supported the rollout of SAP Analytics Cloud (SAC) for the Controlling department.',
+      'Budget control: validated budgets against historical data and tracked variances.',
+      'Supported economic-financial studies for public-tender bids.'
     ],
-    herramientas: ['Power BI', 'SAP BI', 'ERP', 'Excel']
+    herramientas: ['SAP', 'SAP Analytics Cloud', 'Excel']
   },
   {
-    puesto: 'Commercial & Industrial Controller',
+    puesto: 'Commercial Controller – Data Analyst',
     empresa: 'Vacavaliente EU',
     fechas: 'Jul 2025 — Dec 2025 · Elche',
     puntos: [
-      'Automated administrative, commercial, logistics and financial processes.',
-      'Led the internal rollout of the Odoo ERP: bulk data migrations and end-user training.',
+      'Python script (Google Colab) that generates El Corte Inglés delivery notes: from about 8 hours of manual work to 5 minutes.',
+      'Took part in the Odoo ERP rollout: bulk data loads (such as price lists) and end-user training.',
+      'Automated reports and administrative, commercial and logistics processes.',
       'Analysed business KPIs (sales, margins, promotions, ROI) and tracked budget-vs-actual variances.',
       'Supported budgeting, forecasting and monthly closing; evaluated commercial investments and campaigns.'
     ],
-    herramientas: ['Odoo', 'Google Sheets', 'Excel', 'Power BI']
+    herramientas: ['Odoo', 'Python', 'Excel', 'Google Sheets']
   },
   {
     puesto: 'Business Intelligence',
@@ -223,13 +224,13 @@ export default function Home() {
               <li>ETL and data modelling with Power Query and SQL</li>
               <li>KPI reporting and dashboards for decision-making</li>
               <li>Advanced Excel: pivot tables and data cleaning</li>
-              <li>Process and data-flow automation (Power Query, n8n)</li>
+              <li>Process and data-flow automation (Power Query, Python, n8n)</li>
               <li>Statistical analysis in R and first hands-on Machine Learning (thesis)</li>
             </ul>
             <div className="badges">
               <span>Power BI</span><span>Advanced Excel</span><span>Power Query</span><span>SQL</span>
               <span>PostgreSQL</span><span>R</span><span>Metabase</span><span>ETL</span>
-              <span>n8n</span><span>AI (Claude)</span>
+              <span>Python</span><span>n8n</span><span>AI (Claude)</span>
             </div>
           </div>
         </div>
