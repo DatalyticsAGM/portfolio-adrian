@@ -24,6 +24,11 @@ export default function TfmAltadis() {
             (Imperial Brands) que convierte datos dispersos en decisiones de ventas, logística e
             inventario.
           </p>
+          <p className="subtitulo-seccion">
+            <strong>Mi parte:</strong> el módulo de envíos (agregación por producto, segmentación
+            con K-Means y dashboard logístico en Power BI). El ETL inicial y la integración final
+            del informe los hicimos en equipo.
+          </p>
           <div className="etapas">
             <div className="etapa">
               <div className="imagen"><div style={{ fontSize: '3.5rem' }}>🎯</div></div>
@@ -105,7 +110,7 @@ export default function TfmAltadis() {
         <div className="contenedor" style={{ textAlign: 'center' }}>
           <h2 className="titulo-seccion">Documentación del Proyecto</h2>
           <p className="subtitulo-seccion">
-            Consulta la presentación y el documento completo aquí mismo, o descárgalos en PDF.
+            Consulta aquí mismo la presentación defendida ante el tribunal, o descárgala en PDF.
           </p>
 
           <h3 style={{ marginTop: '2.5rem', letterSpacing: '0.06em', textTransform: 'uppercase' }}>
@@ -124,21 +129,6 @@ export default function TfmAltadis() {
             />
           </div>
 
-          <h3 style={{ marginTop: '3.5rem', letterSpacing: '0.06em', textTransform: 'uppercase' }}>
-            El Documento Completo
-          </h3>
-          <p className="subtitulo-seccion" style={{ marginBottom: '1.2rem' }}>
-            La memoria del Trabajo de Fin de Máster.
-          </p>
-          <a href="/docs/tfm-altadis.pdf" download className="boton grande">
-            Descargar el TFM (PDF)
-          </a>
-          <div className="cv-visor" style={{ marginTop: '2rem' }}>
-            <iframe
-              src="/docs/tfm-altadis.pdf"
-              title="TFM: Sistema Integral de BI para Altadis"
-            />
-          </div>
           <p className="nota" style={{ marginTop: '1.5rem' }}>
             También publicado en{' '}
             <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer" style={{ textDecoration: 'underline' }}>
